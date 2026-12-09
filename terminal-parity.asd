@@ -1,7 +1,7 @@
 (defsystem "terminal-parity"
   :version "0.3.0"
   :description "Golden terminal-protocol corpus (libghostty-vt as oracle), replayed against any backend"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("terminal-protocol")
   :serial t
