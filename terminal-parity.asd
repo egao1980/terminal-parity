@@ -15,7 +15,7 @@
 
 (defsystem "terminal-parity/rove"
   :description "DEFINE-PARITY-TESTS: one Rove test per corpus fixture"
-  :depends-on ("terminal-parity" "rove")
+  :depends-on ("terminal-parity" (:version "rove" "0.15.1"))
   :pathname "src"
   :components ((:file "rove")))
 
@@ -26,7 +26,7 @@
   :components ((:file "generate")))
 
 (defsystem "terminal-parity/tests"
-  :depends-on ("terminal-parity" "terminal-parity/rove" "terminal-backend-ghostty" "rove")
+  :depends-on ("terminal-parity" "terminal-parity/rove" "terminal-backend-ghostty" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
